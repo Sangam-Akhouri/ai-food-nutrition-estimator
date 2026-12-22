@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets (never upload your real API key to GitHub!)
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
