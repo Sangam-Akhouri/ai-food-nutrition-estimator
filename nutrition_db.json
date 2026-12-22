@@ -1,0 +1,422 @@
+{
+  "steamed white rice": {
+    "calories": 130,
+    "protein": 2.7,
+    "carbs": 28.2,
+    "fat": 0.3,
+    "fiber": 0.4,
+    "default_grams": 180,
+    "unit": "1 medium bowl",
+    "allergens": []
+  },
+  "brown rice": {
+    "calories": 112,
+    "protein": 2.6,
+    "carbs": 23.5,
+    "fat": 0.9,
+    "fiber": 1.8,
+    "default_grams": 180,
+    "unit": "1 medium bowl",
+    "allergens": []
+  },
+  "jeera rice": {
+    "calories": 155,
+    "protein": 3.0,
+    "carbs": 29.0,
+    "fat": 3.0,
+    "fiber": 0.6,
+    "default_grams": 180,
+    "unit": "1 medium bowl",
+    "allergens": []
+  },
+  "dal tadka": {
+    "calories": 116,
+    "protein": 6.8,
+    "carbs": 16.5,
+    "fat": 2.8,
+    "fiber": 4.2,
+    "default_grams": 150,
+    "unit": "1 katori",
+    "allergens": []
+  },
+  "dal makhani": {
+    "calories": 152,
+    "protein": 6.5,
+    "carbs": 15.8,
+    "fat": 7.2,
+    "fiber": 3.8,
+    "default_grams": 150,
+    "unit": "1 katori",
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "sambar": {
+    "calories": 65,
+    "protein": 3.2,
+    "carbs": 9.8,
+    "fat": 1.5,
+    "fiber": 2.6,
+    "default_grams": 150,
+    "unit": "1 bowl",
+    "allergens": []
+  },
+  "mixed vegetable sabzi": {
+    "calories": 95,
+    "protein": 2.8,
+    "carbs": 11.2,
+    "fat": 4.5,
+    "fiber": 3.5,
+    "default_grams": 120,
+    "unit": "1 katori",
+    "allergens": []
+  },
+  "aloo gobi": {
+    "calories": 102,
+    "protein": 2.5,
+    "carbs": 13.4,
+    "fat": 4.3,
+    "fiber": 2.8,
+    "default_grams": 120,
+    "unit": "1 katori",
+    "allergens": []
+  },
+  "palak paneer": {
+    "calories": 165,
+    "protein": 8.4,
+    "carbs": 6.2,
+    "fat": 12.1,
+    "fiber": 2.4,
+    "default_grams": 150,
+    "unit": "1 katori",
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "paneer butter masala": {
+    "calories": 215,
+    "protein": 8.8,
+    "carbs": 9.5,
+    "fat": 16.2,
+    "fiber": 1.5,
+    "default_grams": 160,
+    "unit": "1 katori",
+    "allergens": [
+      "Dairy",
+      "Nuts"
+    ]
+  },
+  "chole": {
+    "calories": 148,
+    "protein": 7.2,
+    "carbs": 21.4,
+    "fat": 3.9,
+    "fiber": 5.6,
+    "default_grams": 150,
+    "unit": "1 katori",
+    "allergens": []
+  },
+  "rajma": {
+    "calories": 136,
+    "protein": 7.5,
+    "carbs": 20.1,
+    "fat": 2.8,
+    "fiber": 5.8,
+    "default_grams": 150,
+    "unit": "1 katori",
+    "allergens": []
+  },
+  "chapati": {
+    "calories": 264,
+    "protein": 8.5,
+    "carbs": 51.0,
+    "fat": 3.0,
+    "fiber": 6.2,
+    "default_grams": 70,
+    "unit": "2 rotis",
+    "allergens": [
+      "Gluten"
+    ]
+  },
+  "butter naan": {
+    "calories": 310,
+    "protein": 8.2,
+    "carbs": 50.5,
+    "fat": 8.5,
+    "fiber": 2.2,
+    "default_grams": 90,
+    "unit": "1 naan",
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ]
+  },
+  "paratha": {
+    "calories": 295,
+    "protein": 7.1,
+    "carbs": 44.0,
+    "fat": 10.2,
+    "fiber": 4.5,
+    "default_grams": 85,
+    "unit": "1 paratha",
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ]
+  },
+  "masala dosa": {
+    "calories": 185,
+    "protein": 4.2,
+    "carbs": 29.5,
+    "fat": 5.8,
+    "fiber": 2.1,
+    "default_grams": 200,
+    "unit": "1 dosa",
+    "allergens": []
+  },
+  "idli": {
+    "calories": 135,
+    "protein": 4.0,
+    "carbs": 28.0,
+    "fat": 0.6,
+    "fiber": 1.4,
+    "default_grams": 120,
+    "unit": "3 idlis",
+    "allergens": []
+  },
+  "coconut chutney": {
+    "calories": 180,
+    "protein": 2.8,
+    "carbs": 9.5,
+    "fat": 15.0,
+    "fiber": 3.2,
+    "default_grams": 40,
+    "unit": "2 tbsp",
+    "allergens": []
+  },
+  "chicken biryani": {
+    "calories": 182,
+    "protein": 10.2,
+    "carbs": 21.5,
+    "fat": 6.2,
+    "fiber": 1.2,
+    "default_grams": 280,
+    "unit": "1 plate",
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "veg pulao": {
+    "calories": 152,
+    "protein": 3.4,
+    "carbs": 26.8,
+    "fat": 3.5,
+    "fiber": 2.0,
+    "default_grams": 220,
+    "unit": "1 plate",
+    "allergens": []
+  },
+  "curd": {
+    "calories": 61,
+    "protein": 3.5,
+    "carbs": 4.7,
+    "fat": 3.3,
+    "fiber": 0.0,
+    "default_grams": 100,
+    "unit": "1 small bowl",
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "raita": {
+    "calories": 58,
+    "protein": 2.8,
+    "carbs": 4.8,
+    "fat": 3.0,
+    "fiber": 0.5,
+    "default_grams": 100,
+    "unit": "1 small bowl",
+    "allergens": [
+      "Dairy"
+    ]
+  },
+  "papad": {
+    "calories": 371,
+    "protein": 25.5,
+    "carbs": 59.0,
+    "fat": 3.2,
+    "fiber": 8.0,
+    "default_grams": 15,
+    "unit": "1 papad",
+    "allergens": []
+  },
+  "gulab jamun": {
+    "calories": 325,
+    "protein": 4.2,
+    "carbs": 52.0,
+    "fat": 11.5,
+    "fiber": 0.5,
+    "default_grams": 50,
+    "unit": "1 piece",
+    "allergens": [
+      "Dairy",
+      "Gluten"
+    ]
+  },
+  "cucumber salad": {
+    "calories": 22,
+    "protein": 0.8,
+    "carbs": 4.5,
+    "fat": 0.2,
+    "fiber": 1.2,
+    "default_grams": 80,
+    "unit": "1 side serving",
+    "allergens": []
+  },
+  "poha": {
+    "calories": 130,
+    "protein": 2.9,
+    "carbs": 23.5,
+    "fat": 2.8,
+    "fiber": 1.8,
+    "default_grams": 180,
+    "unit": "1 bowl",
+    "allergens": [
+      "Peanuts"
+    ]
+  },
+  "upma": {
+    "calories": 142,
+    "protein": 3.8,
+    "carbs": 24.0,
+    "fat": 3.6,
+    "fiber": 2.1,
+    "default_grams": 180,
+    "unit": "1 bowl",
+    "allergens": [
+      "Gluten"
+    ]
+  },
+  "samosa": {
+    "calories": 262,
+    "protein": 5.1,
+    "carbs": 31.2,
+    "fat": 13.0,
+    "fiber": 2.4,
+    "default_grams": 100,
+    "unit": "1 piece",
+    "allergens": [
+      "Gluten"
+    ]
+  },
+  "boiled egg": {
+    "calories": 155,
+    "protein": 12.6,
+    "carbs": 1.1,
+    "fat": 10.6,
+    "fiber": 0.0,
+    "default_grams": 100,
+    "unit": "2 eggs",
+    "allergens": [
+      "Egg"
+    ]
+  },
+  "grilled chicken breast": {
+    "calories": 165,
+    "protein": 31.0,
+    "carbs": 0.0,
+    "fat": 3.6,
+    "fiber": 0.0,
+    "default_grams": 150,
+    "unit": "1 fillet",
+    "allergens": []
+  },
+  "grilled salmon": {
+    "calories": 208,
+    "protein": 20.4,
+    "carbs": 0.0,
+    "fat": 13.4,
+    "fiber": 0.0,
+    "default_grams": 150,
+    "unit": "1 fillet",
+    "allergens": [
+      "Fish"
+    ]
+  },
+  "steamed asparagus": {
+    "calories": 22,
+    "protein": 2.4,
+    "carbs": 4.1,
+    "fat": 0.2,
+    "fiber": 2.0,
+    "default_grams": 90,
+    "unit": "1 serving",
+    "allergens": []
+  },
+  "roasted carrots": {
+    "calories": 58,
+    "protein": 0.9,
+    "carbs": 10.2,
+    "fat": 1.8,
+    "fiber": 2.8,
+    "default_grams": 80,
+    "unit": "1 serving",
+    "allergens": []
+  },
+  "banana": {
+    "calories": 89,
+    "protein": 1.1,
+    "carbs": 22.8,
+    "fat": 0.3,
+    "fiber": 2.6,
+    "default_grams": 118,
+    "unit": "1 medium",
+    "allergens": []
+  },
+  "apple": {
+    "calories": 52,
+    "protein": 0.3,
+    "carbs": 13.8,
+    "fat": 0.2,
+    "fiber": 2.4,
+    "default_grams": 180,
+    "unit": "1 medium",
+    "allergens": []
+  },
+  "pizza": {
+    "calories": 266,
+    "protein": 11.4,
+    "carbs": 33.3,
+    "fat": 9.8,
+    "fiber": 2.3,
+    "default_grams": 120,
+    "unit": "1 slice",
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ]
+  },
+  "burger": {
+    "calories": 254,
+    "protein": 13.0,
+    "carbs": 24.5,
+    "fat": 11.5,
+    "fiber": 1.5,
+    "default_grams": 180,
+    "unit": "1 burger",
+    "allergens": [
+      "Gluten",
+      "Dairy"
+    ]
+  },
+  "french fries": {
+    "calories": 312,
+    "protein": 3.4,
+    "carbs": 41.4,
+    "fat": 14.7,
+    "fiber": 3.8,
+    "default_grams": 115,
+    "unit": "1 medium serving",
+    "allergens": []
+  }
+}
